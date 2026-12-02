@@ -1,0 +1,16 @@
+[sketch] n=300000 m=200 time 1.3s | noise linf 3.65e-03 rms 1.38e-03 | trunc(r=6) linf 8.63e-08 rms 1.26e-08 | Ghat min 0.502 | max|xi^T t_k| 0.48
+[sdp] p=10 D=3 r=6 d=0: N=8008 moments, M_D 286x286, M_2(g) 66x66, build 0.3s
+[sdp] SCS status=optimal value=0.0018177297308414732 iters=350 time 12.0s (solver 10.114121665999999) | maxrss 1.74 GB
+[rank] masses L(theta): + 0.990693, - 1.34e-11 | ranks M_t(y+) (tol 0.001): {0: 1, 1: 3, 2: 3, 3: 3}
+       sv M_0: 1.0e+00
+       sv M_1: 1.0e+00 1.2e-01 5.4e-02 3.2e-11 1.9e-11 1.6e-11 6.6e-12 3.9e-12
+       sv M_2: 1.0e+00 1.2e-01 5.7e-02 4.8e-10 4.4e-10 2.0e-10 5.2e-11 4.9e-11
+       sv M_3: 1.0e+00 1.2e-01 5.7e-02 4.9e-10 4.5e-10 2.0e-10 8.9e-11 6.4e-11
+[extract] 3 atoms, weights [0.267   0.42821 0.29549]; match {'pos_err': [0.1341310355122437, 0.13519512241638984, 0.28682735425952094], 'w_err': [0.02820697384224835, 0.05451190939962974, 0.01699770321277866], 'pos_err_max': 0.28682735425952094, 'w_err_max': 0.05451190939962974}
+[value] rho (SDP) = 1.817729730841e-03 | J~(extracted) = 1.817729730801e-03 | J~(truth) = 1.826958019548e-03
+[polish] |grad| 4.2e-18 after 2 Newton its (0.0s); J~(polished) = 1.817729730800995e-03; moved pos 1.7e-08, w 1.3e-08; match {'pos_err': [0.13413102186926032, 0.13519510835982027, 0.28682735670714077], 'w_err': [0.028206966915576004, 0.05451191541404582, 0.016997716146068376], 'pos_err_max': 0.28682735670714077, 'w_err_max': 0.05451191541404582}
+[gap] (J~ext - J~pol)/J~pol = 1.19e-16 ; (J~pol - rho)/J~pol = -2.23e-11
+[polish exact exp] J = 1.817729730709e-03 |grad| 4.3e-17; match {'pos_err': [0.13413163723970606, 0.13519444076009546, 0.2868276285006048], 'w_err': [0.028207770667838805, 0.0545126659285442, 0.016997663002124574], 'pos_err_max': 0.2868276285006048, 'w_err_max': 0.0545126659285442}
+[cert] eta at polished atoms: [1. 1. 1.]; multistart sup_X eta = 1.000000000000 (sup-1 = 0.00e+00)
+[sos] identity residual: coeff linf 1.1e-13, sup bound 3.8e-10 (= 2.1e-07 x pen); min eig Z0 -1.5e-19, Z1 -2.9e-20
+[done] total 14.4s

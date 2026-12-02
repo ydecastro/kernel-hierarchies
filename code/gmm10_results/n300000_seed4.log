@@ -1,0 +1,16 @@
+[sketch] n=300000 m=200 time 1.3s | noise linf 3.68e-03 rms 1.49e-03 | trunc(r=6) linf 5.49e-07 rms 4.23e-08 | Ghat min 0.482 | max|xi^T t_k| 0.54
+[sdp] p=10 D=3 r=6 d=0: N=8008 moments, M_D 286x286, M_2(g) 66x66, build 0.3s
+[sdp] SCS status=optimal value=0.0018198372684981585 iters=375 time 12.6s (solver 10.686366165999999) | maxrss 1.42 GB
+[rank] masses L(theta): + 0.992513, - -2.07e-11 | ranks M_t(y+) (tol 0.001): {0: 1, 1: 3, 2: 3, 3: 3}
+       sv M_0: 1.0e+00
+       sv M_1: 1.0e+00 1.2e-01 8.4e-02 1.7e-12 1.3e-12 9.2e-13 7.9e-13 5.4e-13
+       sv M_2: 1.0e+00 1.3e-01 8.7e-02 1.4e-11 9.8e-12 6.4e-12 4.4e-12 3.7e-12
+       sv M_3: 1.0e+00 1.3e-01 8.8e-02 1.7e-11 1.0e-11 9.6e-12 6.9e-12 5.7e-12
+[extract] 3 atoms, weights [0.2448  0.405   0.34272]; match {'pos_err': [0.1266173606200214, 0.10863129863413204, 0.1475870698764024], 'w_err': [0.004996171935188087, 0.0072826781134374685, 0.005200500109514672], 'pos_err_max': 0.1475870698764024, 'w_err_max': 0.0072826781134374685}
+[value] rho (SDP) = 1.819837268498e-03 | J~(extracted) = 1.819837268599e-03 | J~(truth) = 1.827110746306e-03
+[polish] |grad| 1.7e-17 after 4 Newton its (0.0s); J~(polished) = 1.819837268573466e-03; moved pos 2.0e-07, w 1.8e-06; match {'pos_err': [0.12661729776652186, 0.1086312986780466, 0.1475871396018609], 'w_err': [0.004994482073793716, 0.007282787959806858, 0.0051987003813153965], 'pos_err_max': 0.1475871396018609, 'w_err_max': 0.007282787959806858}
+[gap] (J~ext - J~pol)/J~pol = 1.40e-11 ; (J~pol - rho)/J~pol = 4.14e-11
+[polish exact exp] J = 1.819837267043e-03 |grad| 3.8e-17; match {'pos_err': [0.12661872167743707, 0.10862894355434127, 0.1475871717507006], 'w_err': [0.00499652708019277, 0.0072849073426469735, 0.005198625334845941], 'pos_err_max': 0.1475871717507006, 'w_err_max': 0.0072849073426469735}
+[cert] eta at polished atoms: [1. 1. 1.]; multistart sup_X eta = 1.000000000000 (sup-1 = -4.22e-15)
+[sos] identity residual: coeff linf 1.9e-14, sup bound 5.4e-11 (= 3.0e-08 x pen); min eig Z0 -2.2e-19, Z1 -4.4e-20
+[done] total 15.0s

@@ -1,0 +1,16 @@
+[sketch] n=1000000 m=200 time 4.3s | noise linf 2.16e-03 rms 9.00e-04 | trunc(r=6) linf 2.11e-07 rms 1.89e-08 | Ghat min 0.506 | max|xi^T t_k| 0.51
+[sdp] p=10 D=3 r=6 d=0: N=8008 moments, M_D 286x286, M_2(g) 66x66, build 0.3s
+[sdp] SCS status=optimal value=0.0009975934292429213 iters=425 time 13.9s (solver 12.106683541) | maxrss 1.67 GB
+[rank] masses L(theta): + 0.994966, - -2.58e-13 | ranks M_t(y+) (tol 0.001): {0: 1, 1: 3, 2: 3, 3: 3}
+       sv M_0: 1.0e+00
+       sv M_1: 1.0e+00 1.3e-01 9.4e-02 2.6e-11 1.9e-11 1.6e-11 1.6e-11 1.2e-11
+       sv M_2: 1.0e+00 1.4e-01 9.9e-02 4.1e-10 3.6e-10 3.4e-10 7.9e-11 7.8e-11
+       sv M_3: 1.0e+00 1.4e-01 1.0e-01 4.1e-10 3.6e-10 3.6e-10 9.6e-11 9.1e-11
+[extract] 3 atoms, weights [0.43121 0.35446 0.20929]; match {'pos_err': [0.10969159614555209, 0.11044775757945784, 0.06082864438498025], 'w_err': [0.031213623183373895, 0.00445820713189371, 0.040706161498440224], 'pos_err_max': 0.11044775757945784, 'w_err_max': 0.040706161498440224}
+[value] rho (SDP) = 9.975934292429e-04 | J~(extracted) = 9.975934292410e-04 | J~(truth) = 1.000404890723e-03
+[polish] |grad| 7.8e-16 after 6 Newton its (0.0s); J~(polished) = 9.975934292410337e-04; moved pos 3.5e-07, w 3.6e-07; match {'pos_err': [0.10969129938237247, 0.11044804762832418, 0.060828732161616564], 'w_err': [0.03121326140843772, 0.004458528537138018, 0.04070612112877692], 'pos_err_max': 0.11044804762832418, 'w_err_max': 0.04070612112877692}
+[gap] (J~ext - J~pol)/J~pol = 2.17e-16 ; (J~pol - rho)/J~pol = -1.89e-12
+[polish exact exp] J = 9.975934284708e-04 |grad| 3.7e-18; match {'pos_err': [0.10969204543735195, 0.11044847973242516, 0.060827024914637345], 'w_err': [0.031214180455669593, 0.00445877921926191, 0.04070729047215646], 'pos_err_max': 0.11044847973242516, 'w_err_max': 0.04070729047215646}
+[cert] eta at polished atoms: [1. 1. 1.]; multistart sup_X eta = 1.000000000000 (sup-1 = -2.74e-13)
+[sos] identity residual: coeff linf 5.2e-13, sup bound 1.7e-09 (= 1.7e-06 x pen); min eig Z0 -1.4e-19, Z1 -4.2e-20
+[done] total 19.4s

@@ -1,0 +1,16 @@
+[sketch] n=100000 m=200 time 0.5s | noise linf 6.06e-03 rms 2.33e-03 | trunc(r=6) linf 1.76e-07 rms 2.31e-08 | Ghat min 0.466 | max|xi^T t_k| 0.46
+[sdp] p=10 D=3 r=6 d=0: N=8008 moments, M_D 286x286, M_2(g) 66x66, build 0.3s
+[sdp] SCS status=optimal value=0.0031381289667628985 iters=375 time 13.4s (solver 11.487092) | maxrss 1.66 GB
+[rank] masses L(theta): + 0.984879, - 2.44e-13 | ranks M_t(y+) (tol 0.001): {0: 1, 1: 3, 2: 3, 3: 3}
+       sv M_0: 1.0e+00
+       sv M_1: 1.0e+00 7.4e-02 3.8e-02 3.9e-12 3.7e-12 3.1e-12 2.5e-12 1.6e-12
+       sv M_2: 1.0e+00 7.6e-02 3.9e-02 7.5e-11 6.5e-11 5.7e-11 1.7e-11 1.5e-11
+       sv M_3: 1.0e+00 7.6e-02 4.0e-02 7.6e-11 6.7e-11 5.7e-11 1.9e-11 1.6e-11
+[extract] 3 atoms, weights [0.32728 0.25488 0.40272]; match {'pos_err': [0.20155080275656323, 0.2460055852747407, 0.3230809835976396], 'w_err': [0.0027217613313214595, 0.022724282301676724, 0.00488163634904859], 'pos_err_max': 0.3230809835976396, 'w_err_max': 0.022724282301676724}
+[value] rho (SDP) = 3.138128966763e-03 | J~(extracted) = 3.138128966762e-03 | J~(truth) = 3.164726102482e-03
+[polish] |grad| 6.9e-18 after 28 Newton its (0.2s); J~(polished) = 3.138128966761946e-03; moved pos 4.8e-08, w 6.0e-08; match {'pos_err': [0.20155084202574106, 0.24600554522453075, 0.32308099229322], 'w_err': [0.0027218147708287233, 0.02272434229134146, 0.004881642899455307], 'pos_err_max': 0.32308099229322, 'w_err_max': 0.02272434229134146}
+[gap] (J~ext - J~pol)/J~pol = 1.38e-16 ; (J~pol - rho)/J~pol = -3.04e-13
+[polish exact exp] J = 3.138128966602e-03 |grad| 9.8e-18; match {'pos_err': [0.20155022850681012, 0.2460056858203532, 0.3230815846775414], 'w_err': [0.0027209061237929433, 0.022724187141066277, 0.004882396560619895], 'pos_err_max': 0.3230815846775414, 'w_err_max': 0.022724187141066277}
+[cert] eta at polished atoms: [1. 1. 1.]; multistart sup_X eta = 1.000000000000 (sup-1 = -2.22e-16)
+[sos] identity residual: coeff linf 2.7e-13, sup bound 5.1e-10 (= 1.6e-07 x pen); min eig Z0 -1.5e-19, Z1 -3.7e-20
+[done] total 15.2s

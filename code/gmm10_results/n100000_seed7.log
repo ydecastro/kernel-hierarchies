@@ -1,0 +1,16 @@
+[sketch] n=100000 m=200 time 0.5s | noise linf 4.77e-03 rms 2.00e-03 | trunc(r=6) linf 1.40e-07 rms 1.72e-08 | Ghat min 0.520 | max|xi^T t_k| 0.46
+[sdp] p=10 D=3 r=6 d=0: N=8008 moments, M_D 286x286, M_2(g) 66x66, build 0.4s
+[sdp] SCS status=optimal value=0.0031388994712538395 iters=400 time 14.1s (solver 12.137733791) | maxrss 1.35 GB
+[rank] masses L(theta): + 0.985002, - 2.89e-13 | ranks M_t(y+) (tol 0.001): {0: 1, 1: 3, 2: 3, 3: 3}
+       sv M_0: 1.0e+00
+       sv M_1: 1.0e+00 6.3e-02 4.5e-02 7.0e-12 5.5e-12 4.9e-12 4.4e-12 2.9e-12
+       sv M_2: 1.0e+00 6.6e-02 4.7e-02 1.8e-11 1.4e-11 8.4e-12 7.8e-12 7.8e-12
+       sv M_3: 1.0e+00 6.6e-02 4.7e-02 1.9e-11 1.5e-11 1.2e-11 1.0e-11 9.0e-12
+[extract] 3 atoms, weights [0.23452 0.5131  0.23739]; match {'pos_err': [0.3210361158370629, 0.15507997399676027, 0.27174048663062267], 'w_err': [0.11309799995127112, 0.11548448413559656, 0.01261184823468503], 'pos_err_max': 0.3210361158370629, 'w_err_max': 0.11548448413559656}
+[value] rho (SDP) = 3.138899471254e-03 | J~(extracted) = 3.138899471253e-03 | J~(truth) = 3.164002317399e-03
+[polish] |grad| 9.3e-17 after 2 Newton its (0.0s); J~(polished) = 3.138899471252505e-03; moved pos 4.5e-09, w 8.0e-08; match {'pos_err': [0.3210361147911767, 0.15507997450662878, 0.2717404899251859], 'w_err': [0.11309791954976245, 0.11548445290974474, 0.012611799058825923], 'pos_err_max': 0.3210361147911767, 'w_err_max': 0.11548445290974474}
+[gap] (J~ext - J~pol)/J~pol = 5.66e-15 ; (J~pol - rho)/J~pol = -4.25e-13
+[polish exact exp] J = 3.138899470895e-03 |grad| 3.8e-18; match {'pos_err': [0.3210387377629346, 0.15507511393939796, 0.27173971795561974], 'w_err': [0.11310381283035154, 0.11548951674153268, 0.012612628242891777], 'pos_err_max': 0.3210387377629346, 'w_err_max': 0.11548951674153268}
+[cert] eta at polished atoms: [1. 1. 1.]; multistart sup_X eta = 1.000000000000 (sup-1 = -6.00e-15)
+[sos] identity residual: coeff linf 2.6e-14, sup bound 5.9e-12 (= 1.9e-09 x pen); min eig Z0 -1.9e-19, Z1 -2.7e-20
+[done] total 15.7s

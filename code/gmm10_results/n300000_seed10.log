@@ -1,0 +1,16 @@
+[sketch] n=300000 m=200 time 1.3s | noise linf 2.88e-03 rms 1.17e-03 | trunc(r=6) linf 1.50e-07 rms 2.03e-08 | Ghat min 0.484 | max|xi^T t_k| 0.49
+[sdp] p=10 D=3 r=6 d=0: N=8008 moments, M_D 286x286, M_2(g) 66x66, build 0.3s
+[sdp] SCS status=optimal value=0.0018192698768487578 iters=425 time 13.8s (solver 11.909604625) | maxrss 1.55 GB
+[rank] masses L(theta): + 0.991900, - -3.05e-12 | ranks M_t(y+) (tol 0.001): {0: 1, 1: 3, 2: 3, 3: 3}
+       sv M_0: 1.0e+00
+       sv M_1: 1.0e+00 1.3e-01 6.4e-02 3.0e-11 2.3e-11 2.2e-11 1.9e-11 1.7e-11
+       sv M_2: 1.0e+00 1.4e-01 6.8e-02 2.1e-10 1.6e-10 1.5e-10 5.6e-11 4.7e-11
+       sv M_3: 1.0e+00 1.4e-01 6.9e-02 2.2e-10 1.7e-10 1.5e-10 6.1e-11 5.3e-11
+[extract] 3 atoms, weights [0.34634 0.45883 0.18673]; match {'pos_err': [0.15721702365780946, 0.1168712520073242, 0.15922919670884206], 'w_err': [0.05882998154625624, 0.0036640759666834444, 0.06326590719693051], 'pos_err_max': 0.15922919670884206, 'w_err_max': 0.06326590719693051}
+[value] rho (SDP) = 1.819269876849e-03 | J~(extracted) = 1.819269876848e-03 | J~(truth) = 1.826681168790e-03
+[polish] |grad| 1.2e-17 after 3 Newton its (0.0s); J~(polished) = 1.819269876848317e-03; moved pos 1.4e-06, w 7.2e-07; match {'pos_err': [0.15721748901051563, 0.11687136531218255, 0.15922842993383102], 'w_err': [0.05883056020711158, 0.003663938737605177, 0.06326662309674366], 'pos_err_max': 0.15922842993383102, 'w_err_max': 0.06326662309674366}
+[gap] (J~ext - J~pol)/J~pol = 2.38e-16 ; (J~pol - rho)/J~pol = -2.42e-13
+[polish exact exp] J = 1.819269876781e-03 |grad| 8.2e-16; match {'pos_err': [0.15721838820223027, 0.11687147426209632, 0.15922700192839767], 'w_err': [0.05883176990362282, 0.0036638861740710404, 0.06326788539516723], 'pos_err_max': 0.15922700192839767, 'w_err_max': 0.06326788539516723}
+[cert] eta at polished atoms: [1. 1. 1.]; multistart sup_X eta = 1.000000000000 (sup-1 = -3.33e-15)
+[sos] identity residual: coeff linf 1.6e-12, sup bound 5.2e-09 (= 2.9e-06 x pen); min eig Z0 -1.6e-19, Z1 -1.0e-19
+[done] total 16.3s

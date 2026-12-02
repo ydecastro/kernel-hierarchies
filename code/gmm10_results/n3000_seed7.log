@@ -1,0 +1,16 @@
+[sketch] n=3000 m=200 time 0.0s | noise linf 3.29e-02 rms 1.27e-02 | trunc(r=6) linf 1.40e-07 rms 1.72e-08 | Ghat min 0.520 | max|xi^T t_k| 0.46
+[sdp] p=10 D=3 r=6 d=0: N=8008 moments, M_D 286x286, M_2(g) 66x66, build 0.3s
+[sdp] SCS status=optimal value=0.017809099784204054 iters=175 time 7.5s (solver 5.654633125) | maxrss 0.93 GB
+[rank] masses L(theta): + 0.953432, - 3.29e-13 | ranks M_t(y+) (tol 0.001): {0: 1, 1: 1, 2: 1, 3: 1}
+       sv M_0: 1.0e+00
+       sv M_1: 1.0e+00 5.4e-12 3.8e-12 2.8e-12 2.4e-12 1.6e-12 1.3e-12 1.1e-12
+       sv M_2: 1.0e+00 5.5e-12 3.8e-12 2.8e-12 2.5e-12 1.6e-12 1.3e-12 1.1e-12
+       sv M_3: 1.0e+00 5.5e-12 3.9e-12 2.8e-12 2.5e-12 1.6e-12 1.3e-12 1.1e-12
+[extract] 1 atoms, weights [0.95343]; match {'pos_err': [0.534856536100162, 0.5552806571618858, 0.6551316228025155], 'w_err': [0.5534317982422469, 0.6034317982422469, 0.7034317982422469], 'pos_err_max': 0.6551316228025155, 'w_err_max': 0.7034317982422469}
+[value] rho (SDP) = 1.780909978420e-02 | J~(extracted) = 1.780909978419e-02 | J~(truth) = 1.834034377428e-02
+[polish] |grad| 6.9e-18 after 2 Newton its (0.0s); J~(polished) = 1.780909978419339e-02; moved pos 1.2e-12, w 1.1e-12; match {'pos_err': [0.5348565360999024, 0.5552806571614834, 0.655131622803517], 'w_err': [0.5534317982411453, 0.6034317982411453, 0.7034317982411453], 'pos_err_max': 0.655131622803517, 'w_err_max': 0.7034317982411453}
+[gap] (J~ext - J~pol)/J~pol = 0.00e+00 ; (J~pol - rho)/J~pol = -5.99e-13
+[polish exact exp] J = 1.780909978419e-02 |grad| 6.9e-18; match {'pos_err': [0.5348565360998542, 0.555280657161474, 0.6551316228036016], 'w_err': [0.5534317982411461, 0.6034317982411461, 0.7034317982411461], 'pos_err_max': 0.6551316228036016, 'w_err_max': 0.7034317982411461}
+[cert] eta at polished atoms: [1.]; multistart sup_X eta = 1.000000000000 (sup-1 = -3.33e-16)
+[sos] identity residual: coeff linf 6.4e-13, sup bound 1.7e-10 (= 9.3e-09 x pen); min eig Z0 -2.7e-18, Z1 -2.8e-18
+[done] total 8.4s

@@ -1,0 +1,16 @@
+[sketch] n=100000 m=200 time 0.5s | noise linf 4.26e-03 rms 1.89e-03 | trunc(r=6) linf 1.67e-07 rms 1.37e-08 | Ghat min 0.481 | max|xi^T t_k| 0.48
+[sdp] p=10 D=3 r=6 d=0: N=8008 moments, M_D 286x286, M_2(g) 66x66, build 0.3s
+[sdp] SCS status=optimal value=0.0031357647887362465 iters=450 time 15.3s (solver 13.284535333) | maxrss 1.90 GB
+[rank] masses L(theta): + 0.984063, - -2.56e-13 | ranks M_t(y+) (tol 0.001): {0: 1, 1: 3, 2: 3, 3: 3}
+       sv M_0: 1.0e+00
+       sv M_1: 1.0e+00 4.6e-02 1.1e-02 7.9e-12 6.4e-12 3.9e-12 3.5e-12 1.6e-12
+       sv M_2: 1.0e+00 4.8e-02 1.2e-02 1.2e-10 1.2e-10 3.7e-11 3.3e-11 2.0e-11
+       sv M_3: 1.0e+00 4.8e-02 1.2e-02 1.2e-10 1.2e-10 3.9e-11 3.7e-11 2.4e-11
+[extract] 3 atoms, weights [0.30465 0.58917 0.09024]; match {'pos_err': [0.21606305617317004, 0.4401613707727624, 0.30413077334427896], 'w_err': [0.09534771069673931, 0.23916860231799908, 0.15975796491231326], 'pos_err_max': 0.4401613707727624, 'w_err_max': 0.23916860231799908}
+[value] rho (SDP) = 3.135764788736e-03 | J~(extracted) = 3.135764788737e-03 | J~(truth) = 3.163790833684e-03
+[polish] |grad| 4.0e-17 after 2 Newton its (0.0s); J~(polished) = 3.135764788737271e-03; moved pos 3.4e-08, w 1.6e-08; match {'pos_err': [0.21606305620883787, 0.44016137282075085, 0.3041307534112255], 'w_err': [0.09534770879546117, 0.23916861608235174, 0.15975798058024338], 'pos_err_max': 0.44016137282075085, 'w_err_max': 0.23916861608235174}
+[gap] (J~ext - J~pol)/J~pol = 0.00e+00 ; (J~pol - rho)/J~pol = 3.27e-13
+[polish exact exp] J = 3.135764788704e-03 |grad| 5.6e-17; match {'pos_err': [0.2160617970383273, 0.4401620949540746, 0.3041290594541101], 'w_err': [0.09534957583240372, 0.2391714843499354, 0.15975898176543032], 'pos_err_max': 0.4401620949540746, 'w_err_max': 0.2391714843499354}
+[cert] eta at polished atoms: [1. 1. 1.]; multistart sup_X eta = 1.000000000000 (sup-1 = 7.77e-15)
+[sos] identity residual: coeff linf 1.1e-14, sup bound 1.3e-11 (= 4.2e-09 x pen); min eig Z0 -1.6e-19, Z1 -3.0e-20
+[done] total 16.8s

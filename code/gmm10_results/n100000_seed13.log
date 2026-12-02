@@ -1,0 +1,16 @@
+[sketch] n=100000 m=200 time 0.5s | noise linf 4.57e-03 rms 1.96e-03 | trunc(r=6) linf 1.32e-07 rms 1.52e-08 | Ghat min 0.513 | max|xi^T t_k| 0.45
+[sdp] p=10 D=3 r=6 d=0: N=8008 moments, M_D 286x286, M_2(g) 66x66, build 0.3s
+[sdp] SCS status=optimal value=0.0031365460454417047 iters=450 time 15.9s (solver 14.033351166000001) | maxrss 1.56 GB
+[rank] masses L(theta): + 0.984416, - -6.61e-14 | ranks M_t(y+) (tol 0.001): {0: 1, 1: 3, 2: 3, 3: 3}
+       sv M_0: 1.0e+00
+       sv M_1: 1.0e+00 7.2e-02 8.5e-03 2.2e-12 2.0e-12 1.5e-12 1.1e-12 6.1e-13
+       sv M_2: 1.0e+00 7.2e-02 9.1e-03 1.4e-11 1.3e-11 1.0e-11 9.2e-12 8.7e-12
+       sv M_3: 1.0e+00 7.3e-02 9.1e-03 1.6e-11 1.5e-11 1.4e-11 1.2e-11 1.1e-11
+[extract] 3 atoms, weights [0.1712  0.52459 0.28863]; match {'pos_err': [0.2846234768445182, 0.2763936013667327, 0.4523621377878784], 'w_err': [0.12459153709601578, 0.061373830813586994, 0.07880170318737756], 'pos_err_max': 0.4523621377878784, 'w_err_max': 0.12459153709601578}
+[value] rho (SDP) = 3.136546045442e-03 | J~(extracted) = 3.136546045442e-03 | J~(truth) = 3.163927609516e-03
+[polish] |grad| 2.8e-17 after 2 Newton its (0.0s); J~(polished) = 3.136546045442197e-03; moved pos 4.0e-08, w 4.2e-08; match {'pos_err': [0.2846234569726984, 0.27639360111143446, 0.4523621625583377], 'w_err': [0.1245914949060053, 0.06137383034696625, 0.0788016614633085], 'pos_err_max': 0.4523621625583377, 'w_err_max': 0.1245914949060053}
+[gap] (J~ext - J~pol)/J~pol = 0.00e+00 ; (J~pol - rho)/J~pol = 1.57e-13
+[polish exact exp] J = 3.136546045395e-03 |grad| 1.5e-17; match {'pos_err': [0.28462350023538713, 0.27639118755399344, 0.452365601611348], 'w_err': [0.1245915635739323, 0.061378460331038553, 0.07879709997285644], 'pos_err_max': 0.452365601611348, 'w_err_max': 0.1245915635739323}
+[cert] eta at polished atoms: [1. 1. 1.]; multistart sup_X eta = 1.000000000000 (sup-1 = -1.55e-15)
+[sos] identity residual: coeff linf 9.6e-14, sup bound 2.1e-10 (= 6.5e-08 x pen); min eig Z0 -2.5e-19, Z1 -5.2e-20
+[done] total 17.5s
