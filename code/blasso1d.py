@@ -181,7 +181,7 @@ def sketched_blasso(inv_tau, d, label):
     zhat = np.exp(1j * np.outer(xi, X6)).mean(1)                    # (21a)
     Ghat = np.exp(-SIG6 ** 2 * xi ** 2 / 2)
     Xi = np.abs(xi).max()
-    r = next(r for r in range(400) if Xi ** (r + 1) / math.factorial(r + 1) <= 1e-4)   # Lemma 20 with R = 1
+    r = next(r for r in range(400) if Xi ** (r + 1) / math.factorial(r + 1) <= 1e-4)   # Lemma 21 with R = 1
     D = math.ceil((2 * d + r) / 2); th = theta(1, d, a_gmm)
     yp, ym = Moments(1, D), Moments(1, D)
     C = np.zeros((M6, len(yp.all)), complex)                       # c_xi: coefficients of theta_d e_r^(xi)

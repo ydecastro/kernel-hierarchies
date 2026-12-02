@@ -15,7 +15,9 @@ symmetry of the layout causes it. Variants: a, regular simplex and equal weights
   summarise.py      prints the table of results/sym_*.json
   results/          56 runs (8 of variant a, 48 of variants b to e) and precert.json
 
-Outcome: the extra atom persists when the symmetry is broken, 0.08 to 0.34 sigma from the centroid, and the regular
-simplex does not always show it. The pre-certificate is within 1e-5 of 1 on the whole convex hull of the centres at
-side sigma, for regular and perturbed simplices alike, and its margin at the centroid grows like the fourth power of
-the side.
+Outcome: the extra atom persists when the vertices are moved (s + 1 atoms, the extra one 0.14 to 0.29 sigma from
+the centroid); with unequal weights no run returns s + 1 atoms, and an atom near the centroid (0.08 to 0.34 sigma)
+replaces a centre; the regular simplex does not always show the extra atom. At side sigma the pre-certificate is
+within 6e-5 of 1 on the whole convex hull of the centres for the regular simplex and within 5e-4 when the vertices
+are moved; for s = 5 it exceeds 1 at the centroid for four of the seven seeds of the regular simplex. Its margin at
+the centroid grows like the fourth power of the side.

@@ -31,7 +31,7 @@ figs/                          fig_gmm10.pdf (Figure 1), fig_rate.pdf (Figure 2)
 figs/extra/                    further figures produced by the benchmark and robustness notebooks (supplementary, not in the paper)
 ```
 
-| Notebook | Paper (version of 1 December 2026) | What it does | Run time (approx.) |
+| Notebook | Paper (version of 2 December 2026) | What it does | Run time (approx.) |
 |---|---|---|---|
 | `fig_gmm10.ipynb` | §1.3, Figure 1; the ten-dimensional solve of §4.4 | Ten-dimensional Gaussian mixture (three spikes, $N=10^6$, $m=200$ sketches) with the sketched kernel moment-SoS relaxation (23): right number of spikes and global minimum to machine precision, dual certificate checked on both sides; draws `figs/fig_gmm10.pdf` from the stored results in `code/gmm10_results/` (panel (c) over 20 seeds) | about 10 min (`RECOMPUTE = False`: the figure in seconds, the two-sided certificate check of the 38 runs about 10 min, `CHECK_BOTH_SIDES = False` skips it); about 45 min more to recompute the 140 runs on one core |
 | `bench_rate.ipynb` | §3.5, Figure 2 (Theorem 11); §3.7 (the box vertex) | Convergence rate of Theorem 11: certified brackets for λ_{d,n} and ρ_{d,n} with its own primal-dual interior-point solver in a tensor Chebyshev basis; draws `figs/fig_rate.pdf` | 4 s from the cache (`RECOMPUTE = False`) |
